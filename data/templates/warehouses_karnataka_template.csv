@@ -1,0 +1,4 @@
+warehouse_id,district,capacity_kg,handling_cost_per_kg
+WH_BLR_01,Bengaluru Urban,120000,0.25
+WH_MYS_01,Mysuru,80000,0.22
+WH_BLG_01,Belagavi,60000,0.20
